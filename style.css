@@ -1,0 +1,186 @@
+
+/* Réglages généraux */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #29243b;
+  background: #faf9ff;
+  line-height: 1.6;
+}
+
+/* Navigation */
+header {
+  background: white;
+  padding: 18px 8%;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #6554b5;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #29243b;
+}
+
+.navbar a:hover {
+  color: #6554b5;
+}
+
+/* Présentation et photo */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 80px 10%;
+}
+
+.presentation {
+  max-width: 600px;
+}
+
+.surtitre {
+  color: #6554b5;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+h1 span {
+  color: #6554b5;
+}
+
+.hero h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.photo img {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid #e5e0ff;
+}
+
+/* Boutons */
+.bouton {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: #6554b5;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+}
+
+.bouton:hover {
+  background: #493b91;
+}
+
+/* Sections */
+.section {
+  padding: 55px 10%;
+}
+
+.section h2 {
+  color: #6554b5;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+/* Cartes de compétences et projets */
+.grille {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.carte {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.carte h3 {
+  color: #6554b5;
+  margin-bottom: 10px;
+}
+
+/* Contact */
+.contact {
+  text-align: center;
+  background: #eeeaff;
+}
+
+/* Pied de page */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #29243b;
+  color: white;
+}
+
+/* Adaptation aux petits écrans */
+@media (max-width: 700px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 50px 7%;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  .photo img {
+    width: 210px;
+    height: 210px;
+  }
+
+  .grille {
+    grid-template-columns: 1fr;
+  }
+}
